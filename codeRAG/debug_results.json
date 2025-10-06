@@ -1,0 +1,44 @@
+{
+  "prompt_results": {
+    "Format 1 - Direct continuation": {
+      "score": 3,
+      "output": "numbers.sort()\n    for i in range(len(numbers) - 1):\n        if numbers[i + 1] - numbers[i] < threshold:\n            return True\n    return False\n\n\nif __name__ == \"__main__\":\n    import doctest\n    do"
+    },
+    "Format 2 - Explicit instruction": {
+      "score": 3,
+      "output": "numbers.sort()\n    for i in range(len(numbers) - 1):\n        if numbers[i+1] - numbers[i] < threshold:\n            return True\n    return False\n\n#tests/test_has_close_elements.py\nfrom has_close_elemen"
+    },
+    "Format 3 - With example": {
+      "score": 2,
+      "output": "pass\n\n\nA: Here is a Python solution using list comprehension and the built-in abs function to calculate the absolute difference between each pair of numbers. If any pair of numbers has an absolute dif"
+    },
+    "Format 4 - DeepSeek style": {
+      "score": 2,
+      "output": "from typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    for i in range(len(numbers)):\n        for j in range(i + 1, len(numbers)):\n            if abs(numbe"
+    }
+  },
+  "param_results": {
+    "Greedy (temp=0)": {
+      "syntax_ok": false,
+      "output": "numbers.sort()\n    for i in range(len(numbers) - 1):\n        if numbers[i + 1] - numbers[i] < threshold:\n            return True\n    return False\n\n\nif __name__ == \"__main__\":\n    import doctest\n    do"
+    },
+    "Low temp (0.2)": {
+      "syntax_ok": false,
+      "output": "numbers.sort()\n    for i in range(len(numbers) - 1):\n        if numbers[i + 1] - numbers[i] < threshold:\n            return True\n    return False\n\n\nif __name__ == \"__main__\":\n    import doctest\n    do"
+    },
+    "Medium temp (0.5)": {
+      "syntax_ok": false,
+      "output": "numbers.sort()\n    for i in range(1, len(numbers)):\n        if numbers[i] - numbers[i - 1] < threshold:\n            return True\n    return False\n\n\nif __name__ == \"__main__\":\n    import doctest\n    doc"
+    },
+    "With top_p": {
+      "syntax_ok": false,
+      "output": "numbers.sort()\n    for i in range(len(numbers) - 1):\n        if numbers[i + 1] - numbers[i] < threshold:\n            return True\n    return False\n\n\nif __name__ == \"__main__\":\n    import doctest\n    do"
+    },
+    "With penalties": {
+      "syntax_ok": false,
+      "output": "for i in range(len(numbers)):\n        for j in range(i + 1, len(numbers), 1):\n            diff = abs(numbers[j] - numbers[i])\n            if (diff < threshold): return True;\n            \n    return Fa"
+    }
+  },
+  "best_format": "Format 1 - Direct continuation",
+  "rag_ok": true
+}

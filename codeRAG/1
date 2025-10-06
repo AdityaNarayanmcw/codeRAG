@@ -1,0 +1,231 @@
+NDCG@10: 1.00
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:32014 for open-end generation.
+Loaded deepseek-ai/DeepSeek-Coder-1.3B-base successfully
+
+Generating for HUMANEVAL:
+Generated for 'from typing import List
+
+
+def has_close_elements(n...': for idx, elem in enumerate(numbers):
+#     for idx2, elem2 in enumerate(numbers):
+#         if idx != idx2:
+#             if abs(
+Generated for 'from typing import List
+
+
+def separate_paren_group...': def separate_paren_groups(paren_string):
+#         return [x for x in paren_string.split(' ') if x]
+ Problem: from typing import List
+
+
+def parse_music(music_string: str) -> List[int]:
+    """ Input to this function is a string representing musical notes in a special ASCII format.
+    Your task is to parse this string and return list of integers corresponding to how many beats does each
+    not last.
+
+    Here is a legend:
+    'o' - whole note, lasts four beats
+    'o|
+
+from typing import List
+
+
+def separate_paren_groups(paren_string: str) -> List[str]:
+    """ Input to this function is a string containing multiple groups of nested parentheses. Your goal is to
+    separate those group into separate strings and return the list of those.
+    Separate groups are balanced (each open brace is properly closed) and not nested within each other
+    Ignore any spaces
+Generated for '
+
+def truncate_number(number: float) -> float:
+   ...': return is_prime_factor(n, p) and is_prime_factor(p, q) and is_prime_factor(q, r) and is_prime_factor(r, s) and is_prime_factor(s, n)
+Generated for 'from typing import List
+
+
+def below_zero(operation...': balance = 0
+#     for op in operations:
+#         balance += op
+#         if balance < 0:
+#             return True
+#     return False
+ Problem: from typing import List
+
+
+def count_pairs(numbers: List[int]) -> int:
+    """ You're given a list of integers.
+    Your task is to count the number of pairs of numbers in the list that sum to zero.
+    >>> count_pairs([1, 3, 5, -2, 4, 7, 9])
+    3
+    >>> count_pairs([1, 3, 5, -2, 4, 7, 9, 10])
+    4
+    """
+
+Solution:     c = collections.Counter(numbers)
+    return sum(v * (v - 1) // 2 for v in c.values())
+ Problem: 
+
+def sum_of_squares(numbers: List[int]) -> int:
+    """ You're given a list of integers.
+    Your task is to return the sum of squares of all the elements in the list.
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9])
+    153
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9, 10])
+    367
+    """
+
+Solution:     return sum(n * n for n in numbers)
+ Problem: 
+
+def sum_of_squares(numbers: List[int]) -> int:
+    """ You're given a list of integers.
+    Your task is to return the sum of squares of all the elements in the list.
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9])
+    153
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9, 10])
+    367
+    """
+
+Solution:     return sum(n * n for n in numbers)
+ Problem: 
+
+def sum_of_squares(numbers: List[int]) -> int:
+    """ You're given a list of integers.
+    Your task is to return the sum of squares of all the elements in the list.
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9])
+    153
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9, 10])
+    367
+    """
+
+Solution:     return sum(n * n for n in numbers)
+ Problem: 
+
+def sum_of_squares(numbers: List[int]) -> int:
+    """ You're given a list of integers.
+    Your task is to return the sum of squares of all the elements in the list.
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9])
+    153
+    >>> sum_of_squares([1, 3, 5, -2, 4, 7, 9, 10])
+    367
+    """
+
+Solution:     return sum(n * n for n
+Generated for 'from typing import List
+
+
+def mean_absolute_deviat...': mean = sum(numbers) / len(numbers)
+#     return sum(abs(x - mean) for x in numbers) / len(numbers)
+ Problem: from typing import List, Tuple
+
+
+def find_closest_elements(numbers: List[float]) -> Tuple[float, float]:
+    """ From a supplied list of numbers (of length at least two) select and return two that are the closest to each
+    other and return them in order (smaller number, larger number).
+    >>> find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2])
+    (2.0, 2.2)
+    >>> find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0])
+    (2.0, 2.0)
+    """
+
+Solution:     closest_pair = None
+    distance = None
+
+    for idx, elem in enumerate(numbers):
+        for idx2, elem2 in enumerate(numbers):
+            if idx != idx2:
+                if distance is None:
+                    distance = abs(elem - elem2)
+                    closest_pair = tuple(sorted([elem, elem2]))
+
+Generating for MBPP:
+Generated for 'Write a function to find the minimum cost path to ...': def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and n == 0:
+#         return cost[m][n]
+#     return cost[m][n] + min(min_cost_path(cost, m - 1, n), min_cost_path(cost, m, n - 1))
+
+# def min_cost_path(cost, m, n):
+#     if m < 0 or n < 0:
+#         return float('inf')
+#     if m == 0 and
+Generated for 'Write a function to find the similar elements from...': def tuple_intersection(test_list1, test_list2):
+#   res = set([t
+Generated for 'Write a python function to identify non-prime numb...': def prime(n): 
+#     if n == 1: 
+#         return False 
+#     elif n == 2: 
+#         return True
+Generated for 'Write a function to find the largest integers from...': import heapq
+
+def merge_sorted_list(num1,num2,num3):
+  num1=sorted(num1)
+  num2=sorted(num2)
+  num3=sorted(num3)
+  result = heapq.merge(num1,num2,num3)
+  return list(result)
+Generated for 'Write a function to find the number of ways to fil...': def domino(n):
+#     if n == 1:
+#         return 1
+#     elif n == 2:
+#         return 2
+#     else:
+#         return domino(n-1) + domino(n-2) Problem: Write a function to find the number of ways to fill it with 2 x 1 domino
+No generated code for HUMANEVAL
+No generated code for MBPP
+
+Evaluation Summary:
+Humaneval Pass@1: N/A (no results)
+Mbpp Pass@1: N/A (no results)
+RAG pipeline complete! Check outputs.

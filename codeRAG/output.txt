@@ -1,0 +1,69 @@
+Loading RAG components...
+Loaded 664 corpus documents
+Loading model deepseek-ai/DeepSeek-Coder-7B-instruct...
+Model loaded. Ready to generate!
+
+✗ Syn | ✗ Test | has_close_elements             [best-effort]
+✓ Syn | ✓ Test | separate_paren_groups          [self-correction]
+✓ Syn | ✓ Test | truncate_number                [self-correction]
+✓ Syn | ✓ Test | below_zero                     [self-correction]
+✓ Syn | ✓ Test | mean_absolute_deviation        [voting]
+✓ Syn | ✓ Test | intersperse                    [self-correction]
+✓ Syn | ✓ Test | parse_nested_parens            [self-correction]
+✗ Syn | ✗ Test | filter_by_substring            [best-effort]
+✓ Syn | ✓ Test | sum_product                    [self-correction]
+✓ Syn | ✓ Test | rolling_max                    [self-correction]
+✓ Syn | ✓ Test | is_palindrome                  [self-correction]
+✓ Syn | ✓ Test | string_xor                     [voting]
+✗ Syn | ✗ Test | longest                        [best-effort]
+✓ Syn | ✓ Test | greatest_common_divisor        [voting]
+✓ Syn | ✓ Test | all_prefixes                   [voting]
+✓ Syn | ✓ Test | string_sequence                [voting]
+✓ Syn | ✓ Test | count_distinct_characters      [self-correction]
+✓ Syn | ✓ Test | parse_music                    [voting]
+✓ Syn | ✓ Test | how_many_times                 [voting]
+✓ Syn | ✓ Test | sort_numbers                   [self-correction]
+✗ Syn | ✗ Test | find_closest_elements          [best-effort]
+✗ Syn | ✗ Test | rescale_to_unit                [best-effort]
+✓ Syn | ✓ Test | filter_integers                [self-correction]
+✓ Syn | ✓ Test | strlen                         [self-correction]
+✓ Syn | ✓ Test | largest_divisor                [self-correction]
+✓ Syn | ✓ Test | factorize                      [self-correction]
+✓ Syn | ✓ Test | remove_duplicates              [voting]
+✓ Syn | ✓ Test | flip_case                      [self-correction]
+✓ Syn | ✓ Test | concatenate                    [self-correction]
+✓ Syn | ✓ Test | filter_by_prefix               [self-correction]
+
+======================================================================
+HUMANEVAL RESULTS:
+  Syntax Correct: 25/30 (83.3%)
+  Tests Passed:   25/30 (83.3%)
+  Via Self-Correction: 17
+  Via Voting: 8
+======================================================================
+
+✓ Syn | ✗ Test | min_cost                       [best-effort]
+✓ Syn | ✓ Test | similar_elements               [voting]
+✓ Syn | ✓ Test | is_not_prime                   [voting]
+✓ Syn | ✓ Test | heap_queue_largest             [voting]
+✓ Syn | ✗ Test | count_ways                     [best-effort]
+✓ Syn | ✗ Test | is_Power_Of_Two                [best-effort]
+✓ Syn | ✓ Test | find_char_long                 [self-correction]
+✓ Syn | ✓ Test | square_nums                    [self-correction]
+✓ Syn | ✗ Test | find_Rotations                 [best-effort]
+✓ Syn | ✓ Test | small_nnum                     [self-correction]
+✗ Syn | ✗ Test | remove_Occ                     [best-effort]
+✓ Syn | ✓ Test | sort_matrix                    [self-correction]
+✗ Syn | ✗ Test | count_common                   [best-effort]
+✓ Syn | ✓ Test | find_Volume                    [self-correction]
+✓ Syn | ✗ Test | split_lowerstring              [best-effort]
+
+======================================================================
+MBPP RESULTS:
+  Syntax Correct: 13/15 (86.7%)
+  Tests Passed:   8/15 (53.3%)
+  Via Self-Correction: 5
+  Via Voting: 3
+======================================================================
+
+✅ All done! Check the output files in generated_outputs
